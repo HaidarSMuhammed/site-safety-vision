@@ -1,0 +1,9 @@
+{
+ "source": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Chantier_-ID_Cin%C3%A9-10_Novembre_2020-Colomiers.webm",
+ "frames": 350,
+ "fps": 25.0,
+ "tracks": 19,
+ "mean_people": 2.9171428571428573,
+ "verdict_changes_per_frame_basis": 19,
+ "verdict_changes_after_voting": 1
+}

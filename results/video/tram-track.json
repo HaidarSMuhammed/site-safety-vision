@@ -1,0 +1,9 @@
+{
+ "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Rekonstrukce_smy%C4%8Dky_Florenc%2C_p%C5%99en%C3%A1%C5%A1en%C3%AD_koleje.webm",
+ "frames": 500,
+ "fps": 25.0,
+ "tracks": 58,
+ "mean_people": 7.118,
+ "verdict_changes_per_frame_basis": 150,
+ "verdict_changes_after_voting": 13
+}
